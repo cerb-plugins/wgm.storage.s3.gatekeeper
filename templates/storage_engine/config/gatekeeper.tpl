@@ -2,13 +2,13 @@ This engine stores content in Amazon S3 but protects credentials by signing requ
 <br>
 
 <b>URL to Gatekeeper script:</b><br>
-<input type="url" name="url" size="64" value="{$profile->params.url}"><br>
+<input type="text" name="url" size="64" value="{$profile->params.url}"><br>
 
 <b>Login:</b><br>
 <input type="text" name="username" size="32" value="{$profile->params.username}"><br>
 
 <b>Password:</b><br>
-<input type="password" name="password" size="32" value="{$profile->params.password}"><br>
+<input type="password" name="password" size="32" value="{$profile->params.password}" autocomplete="off" spellcheck="false"><br>
 
 <b>Bucket:</b><br>
 <input type="text" name="bucket" size="32" value="{$profile->params.bucket}"><br>
